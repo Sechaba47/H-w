@@ -1,0 +1,66 @@
+body{ margin: 0;
+      height: 100vh;
+      background: linear-gradient(45deg, red, orange, yellow, green, blue, indigo, violet);
+      background-size: 400% 400%;
+      animation: gradientAnimation 10s infinite;
+    }
+
+    @keyframes gradientAnimation {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+	
+
+h1{
+	text-align: center;
+	font-style: italic;
+	color: black;
+	
+}
+.container{
+	display: grid;
+	grid-template-columns: auto auto auto;
+	background-image:url('code.JPG') ;
+	gap: 25px;
+	color: blue;
+	border-radius:50px;
+	padding: 50px;
+	
+}
+.container div{
+
+	background-color:whitesmoke ;
+	color: blue;
+	font-style: bold;
+	border-radius: 25px;
+	padding: 25px;
+	border: 25px;
+	grid-gap: 5px;
+}
+    .container2 {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px; 
+      justify-content: center; 
+	  border-radius: 50px;
+    }
+
+    
+    .container2 div {
+      width: 100%;
+      max-width: 300px; 
+      height: auto;
+      border-radius: 50px; 
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+    }
+	.container3{
+		display: -ms-inline-grid;
+		text-wrap:fill ;
+		text-align: right;
+		
+	}
+	.container3 div{
+		border-radius: 50px;
+		text-align: right;
+	}
